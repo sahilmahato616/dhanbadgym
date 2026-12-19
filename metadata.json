@@ -1,0 +1,8 @@
+{
+  "name": "DHANBAD GYM – WORLD CLASS",
+  "description": "World-class strength training, bodybuilding, cardio conditioning, personal training, and member transformation center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
